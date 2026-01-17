@@ -1,10 +1,10 @@
-import java.util.Scanner
+import java.util.Scanner;
 public class AreaCirculo {
 
     public static void main(String[] args) {
 
         
-        Scanner sc = Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
 
         final double PI = 3.1416;
 
